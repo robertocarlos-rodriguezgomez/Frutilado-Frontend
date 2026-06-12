@@ -1,0 +1,22 @@
+{
+  "name": "frutilado-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Componente front-end para el sistema de facturacion electronica e inventarios de la heladeria Frutilado.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest",
+    "react-router-dom": "latest",
+    "bootstrap": "latest",
+    "bootstrap-icons": "latest"
+  },
+  "devDependencies": {}
+}
